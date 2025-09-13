@@ -20,4 +20,10 @@ AI / ML learns patterns from data **instead of being explicitly programmed**.
 
 A subset of AI where systems learn from data and improve without being explicitly programmed.
 
+## Types of Machine Learning
+
+## Supervised learning -> Labeled data
+## Unsupervised Learning -> Unlabeled data
+## Reinforcement Learning -> Learning via rewards and penalties.
+
 
